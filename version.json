@@ -1,10 +1,10 @@
 {
-  "version": "2.2.0",
-  "code": 13,
-  "apk": "https://raw.githubusercontent.com/gribchenko/kingsfall-releases/main/Kingsfall-2.2.0.apk",
-  "sha256": "16aa78d3408df84814516e5e131be183df6661a6885090d563b2b6769eb9170a",
+  "version": "2.3.0",
+  "code": 14,
+  "apk": "https://raw.githubusercontent.com/gribchenko/kingsfall-releases/main/Kingsfall-2.3.0.apk",
+  "sha256": "9f296a9200f80306fec5265fd97225fa074059768260bfcf9c1acaf4bb9861e5",
   "notes": {
-    "uk": "Фотореалістична гармата, ворота, щити й бочки, новий король, повтор крутих пострілів і кінематографічні ракурси камери.",
-    "en": "Photoreal cannon, gates, shields and barrels, a new king, replays of great shots and cinematic camera angles."
+    "uk": "Розбивне оточення: дерева падають від влучань, паркани, бочки, ящики й порохові бочки, що вибухають. Усе зруйноване лишається на полі до кінця бою.",
+    "en": "Destructible surroundings: trees fall when hit, fences, barrels, crates and exploding powder kegs. Everything broken stays on the field for the whole battle."
   }
 }
