@@ -1,10 +1,10 @@
 {
-  "version": "2.0.2",
-  "code": 11,
-  "apk": "https://raw.githubusercontent.com/gribchenko/kingsfall-releases/main/Kingsfall-2.0.2.apk",
-  "sha256": "5a44f9ad77f9c5c3c1a530ae1af3640bb0bdd6bc4a81b03d156b97f440e2b551",
+  "version": "2.1.0",
+  "code": 12,
+  "apk": "https://raw.githubusercontent.com/gribchenko/kingsfall-releases/main/Kingsfall-2.1.0.apk",
+  "sha256": "558d0443c2af657069771b4fcfa0c0b969547ff035ab47d576b50d0a0ed0f920",
   "notes": {
-    "uk": "Перша версія з постійним підписом: далі оновлення встановлюються поверх, прогрес зберігається. Якщо Android не дає оновити — видаліть стару версію й встановіть цю.",
-    "en": "First build with the permanent signature: future updates install over it and keep progress. If Android refuses to update, uninstall the old version and install this one."
+    "uk": "Карта походу з главами, нові вежі (кругла, ступінчаста, замок, вежа-стовп), реалістичні уламки, непередбачуваний суперник.",
+    "en": "Journey map with chapters, new towers (round, stepped, castle, pillar), realistic debris, unpredictable opponent."
   }
 }
