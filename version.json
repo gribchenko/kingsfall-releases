@@ -1,0 +1,10 @@
+{
+  "version": "2.0.1",
+  "code": 10,
+  "apk": "https://raw.githubusercontent.com/gribchenko/kingsfall-releases/main/Kingsfall-2.0.1.apk",
+  "sha256": "ac34fcf9984e246c7ffb797f43f41c9962cdca27cfa3077117eeaa60746e9b1e",
+  "notes": {
+    "uk": "Гармати на вежах поруч із королем, плавніша графіка, заставка GSA Production.",
+    "en": "Cannons on tower tops next to the king, smoother graphics, GSA Production splash."
+  }
+}
