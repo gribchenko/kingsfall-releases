@@ -1,10 +1,10 @@
 {
-  "version": "2.0.1",
-  "code": 10,
-  "apk": "https://raw.githubusercontent.com/gribchenko/kingsfall-releases/main/Kingsfall-2.0.1.apk",
-  "sha256": "ac34fcf9984e246c7ffb797f43f41c9962cdca27cfa3077117eeaa60746e9b1e",
+  "version": "2.0.2",
+  "code": 11,
+  "apk": "https://raw.githubusercontent.com/gribchenko/kingsfall-releases/main/Kingsfall-2.0.2.apk",
+  "sha256": "5a44f9ad77f9c5c3c1a530ae1af3640bb0bdd6bc4a81b03d156b97f440e2b551",
   "notes": {
-    "uk": "Гармати на вежах поруч із королем, плавніша графіка, заставка GSA Production.",
-    "en": "Cannons on tower tops next to the king, smoother graphics, GSA Production splash."
+    "uk": "Перша версія з постійним підписом: далі оновлення встановлюються поверх, прогрес зберігається. Якщо Android не дає оновити — видаліть стару версію й встановіть цю.",
+    "en": "First build with the permanent signature: future updates install over it and keep progress. If Android refuses to update, uninstall the old version and install this one."
   }
 }
