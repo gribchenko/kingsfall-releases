@@ -1,10 +1,10 @@
 {
-  "version": "2.1.0",
-  "code": 12,
-  "apk": "https://raw.githubusercontent.com/gribchenko/kingsfall-releases/main/Kingsfall-2.1.0.apk",
-  "sha256": "558d0443c2af657069771b4fcfa0c0b969547ff035ab47d576b50d0a0ed0f920",
+  "version": "2.2.0",
+  "code": 13,
+  "apk": "https://raw.githubusercontent.com/gribchenko/kingsfall-releases/main/Kingsfall-2.2.0.apk",
+  "sha256": "16aa78d3408df84814516e5e131be183df6661a6885090d563b2b6769eb9170a",
   "notes": {
-    "uk": "Карта походу з главами, нові вежі (кругла, ступінчаста, замок, вежа-стовп), реалістичні уламки, непередбачуваний суперник.",
-    "en": "Journey map with chapters, new towers (round, stepped, castle, pillar), realistic debris, unpredictable opponent."
+    "uk": "Фотореалістична гармата, ворота, щити й бочки, новий король, повтор крутих пострілів і кінематографічні ракурси камери.",
+    "en": "Photoreal cannon, gates, shields and barrels, a new king, replays of great shots and cinematic camera angles."
   }
 }
