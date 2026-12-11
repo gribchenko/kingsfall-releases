@@ -1,10 +1,10 @@
 {
-  "version": "2.3.0",
-  "code": 14,
-  "apk": "https://raw.githubusercontent.com/gribchenko/kingsfall-releases/main/Kingsfall-2.3.0.apk",
-  "sha256": "9f296a9200f80306fec5265fd97225fa074059768260bfcf9c1acaf4bb9861e5",
+  "version": "2.4.0",
+  "code": 15,
+  "apk": "https://raw.githubusercontent.com/gribchenko/kingsfall-releases/main/Kingsfall-2.4.0.apk",
+  "sha256": "b66a7fae9f3411bd65220327ef9e9f30aa1013abae90b013655c3c967c9db538",
   "notes": {
-    "uk": "Розбивне оточення: дерева падають від влучань, паркани, бочки, ящики й порохові бочки, що вибухають. Усе зруйноване лишається на полі до кінця бою.",
-    "en": "Destructible surroundings: trees fall when hit, fences, barrels, crates and exploding powder kegs. Everything broken stays on the field for the whole battle."
+    "uk": "Новий яскравий мультяшний інтерфейс: глянцеві кнопки, велика кнопка рівня, картки подій, нижня панель навігації. Соковитіші кольори в грі.",
+    "en": "New bright cartoon UI: glossy buttons, a big level button, event cards, bottom navigation bar. Juicier colors in battle."
   }
 }
